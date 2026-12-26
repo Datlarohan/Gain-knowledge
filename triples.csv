@@ -1,0 +1,8 @@
+subject,relation,object
+Asha,WORKS_ON,Project Atlas
+Ravi,WORKS_ON,Project Atlas
+Ravi,WORKS_ON,Project Beacon
+Meera,MANAGES,Project Atlas
+Project Atlas,USES,Neo4j
+Project Beacon,USES,PostgreSQL
+Project Atlas,DEPENDS_ON,Project Beacon
